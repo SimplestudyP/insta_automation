@@ -1,0 +1,52 @@
+{
+ "handle": "theinnercommunity",
+ "style": "premium-minimal",
+ "hook_type": "identity-gap",
+ "theme": "loving the idea of discipline more than the daily work",
+ "experiment": "After the 2026-11-28 flop (ten carousels all at reach 1-2, zero engagement): new hook type (identity gap instead of mirror/confession), new theme, CTA changed to send-to-one-person and name your hard thing, hashtag set rotated to a new combination. Photo style, 7 slides and ~22:00 IST unchanged.",
+ "slides": [
+  {
+   "text": "You love the [[idea]] of discipline, not the work.",
+   "image": "03-gym-rack",
+   "key": "italic",
+   "size": "l"
+  },
+  {
+   "text": "Everyone wants the ending. Almost nobody wants the [[middle]].",
+   "image": "11-crane-hook",
+   "key": "italic",
+   "size": "m"
+  },
+  {
+   "text": "Motivation is a [[visitor]]. Discipline lives here.",
+   "image": "01-office-window",
+   "key": "box",
+   "size": "m"
+  },
+  {
+   "text": "Nobody feels like doing the [[rep]]. They do it anyway.",
+   "image": "04-deadlift",
+   "key": "sans",
+   "size": "l"
+  },
+  {
+   "text": "Most of the work happens on days nobody would [[film]].",
+   "image": "10-alley-bag",
+   "key": "italic",
+   "size": "s"
+  },
+  {
+   "text": "Be the one already [[working]] when the room is quiet.",
+   "image": "12-cafe-silhouette",
+   "key": "roman",
+   "size": "l"
+  },
+  {
+   "text": "Decide now. [[Send]] this to one person and name your hard thing.",
+   "image": "14-night-laptop",
+   "key": "sans",
+   "size": "m",
+   "scene": "blue"
+  }
+ ]
+}
