@@ -1,0 +1,52 @@
+{
+  "handle": "theinnercommunity",
+  "style": "premium-minimal",
+  "hook_type": "excuse-audit",
+  "theme": "rehearsed excuses versus doing the work",
+  "experiment": "After the 2026-11-29 flop (eleven carousels, all reach 1-2, zero engagement; no pattern to lean into): new hook type (excuse-audit instead of identity gap), new theme, CTA changed to pick-one-avoided-task-and-save-until-done, caption second line asks for a finish-by-midnight action, hashtag set rotated to a new combination. Photo style, 7 slides and ~22:00 IST unchanged.",
+  "slides": [
+    {
+      "text": "Your excuses are beautifully [[rehearsed]].",
+      "image": "02-bed-laptop",
+      "key": "italic",
+      "size": "xl"
+    },
+    {
+      "text": "While you rehearse, someone else is [[doing]].",
+      "image": "12-cafe-silhouette",
+      "key": "sans",
+      "size": "m"
+    },
+    {
+      "text": "An excuse feels like a reason. It is a [[habit]].",
+      "image": "03-gym-rack",
+      "key": "italic",
+      "size": "m"
+    },
+    {
+      "text": "Drop the excuse. Pick up the [[tool]].",
+      "image": "13-saw-dust",
+      "key": "box",
+      "size": "l"
+    },
+    {
+      "text": "Real work looks lonely at the [[start]].",
+      "image": "07-carrying-beam",
+      "key": "italic",
+      "size": "m"
+    },
+    {
+      "text": "Starting late still beats [[never]].",
+      "image": "09-need-a-job",
+      "key": "roman",
+      "size": "l"
+    },
+    {
+      "text": "Decide now. Pick one avoided task. [[Save]] this until it is done.",
+      "image": "08-heavy-sack",
+      "key": "sans",
+      "size": "m",
+      "scene": "blue"
+    }
+  ]
+}
